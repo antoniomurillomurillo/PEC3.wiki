@@ -22,17 +22,25 @@ Una vez explorado mi entorno y buscando los nuevos modelos híbridos que tengo a
 
 ## • Just Dance de Nintendo Wii.
 
-Just dance Wii es un juego interactivo creado por Nintendo para su consola Wii, entre otras, su característica más distintiva es su mando inalámbrico,el Wii Remote, el cual puede usarse como un dispositido de mano La característica más distintiva de la consola es su mando inalámbrico, el Wii Remote, el cual puede usarse como un dispositivo de mano con el que se puede apuntar, además de poder detectar movimientos en un plano tridimensional. Otra de sus peculiaridades era el servicio WiiConnect24, que permitía recibir mensajes y actualizaciones a través de Internet en modo de espera.14​ Adicionalmente, la consola puede sincronizarse con la portátil Nintendo DS, lo cual permite que Wii aproveche la pantalla táctil de la Nintendo DS como mando alternativo.
+Just dance Wii es un juego interactivo creado por Nintendo para su consola Wii, entre otras, su característica más distintiva es su mando inalámbrico, el Wii Remote, el cual puede usarse como un dispositivo de mano La característica más distintiva de la consola es su mando inalámbrico, el Wii Remote, el cual puede usarse como un dispositivo de mano con el que se puede apuntar, además de poder detectar movimientos en un plano tridimensional. Otra de sus peculiaridades era el servicio WiiConnect24, que permitía recibir mensajes y actualizaciones a través de Internet en modo de espera.14​ Adicionalmente, la consola puede sincronizarse con la portátil Nintendo DS, lo cual permite que Wii aproveche la pantalla táctil de la Nintendo DS como mando alternativo.
 
 
 ![](https://img.youtube.com/vi/VtSzAMlHapI/hqdefault.jpg)
 
 
-Nintendo Wii con el juego Just Dance que nos ayuda a aprender a bailar combinando las nuevas tecnologías con los métodos tradicionales, dotando al juego de unos mandos que transmiten nuestros movimientos a la consola que analiza y puntúa su exactitud, la maraca y nombre del juego son los que hemos usado en casa durante mucho tiempo de ahí mi elección, si bien en el mercado hay varias opciones disponibles.
+Nintendo Wii con el juego Just Dance, entre otros, que nos ayuda a aprender a bailar combinando las nuevas tecnologías con los métodos tradicionales, dotando al juego de unos mandos que transmiten nuestros movimientos a la consola que analiza y puntúa su exactitud, la maraca y nombre del juego son los que hemos usado en casa durante mucho tiempo de ahí mi elección, si bien en el mercado hay varias opciones disponibles.
 
 El el caso del Just Dance para Wii, con el nuevo mando y el software que proporciona valores de posicionamiento en 3 dimensiones en ambas manos, con lo que se crea un software de control novedoso para los juegos de dos dimensiones que daba el interface anterior por ejemplo el joystick que proporcionaba el eje x e y el mando de la wii añade la z, así como acelerómetro. El resultado de la hibridación dio como fruto una nueva saga de juegos que pasaron de la mesa a estar en pie y que en vez de mover una mano sea todo el cuerpo el que interactúe con el software de entretenimiento, que entre otras cosas han contribuido a fomentar el ejercicio físico.
 
-[Nintendo Wii con su mando](https://th.bing.com/th/id/OIP.6GTwDtBxqwsVr5GEhwiu5gHaHa?w=167&h=180&c=7&r=0&o=5&pid=1.7)
+![Nintendo Wii con mando](https://th.bing.com/th/id/OIP.6GTwDtBxqwsVr5GEhwiu5gHaHa?w=167&h=180&c=7&r=0&o=5&pid=1.7)
+
+Otro dato a tener en cuenta es la forma de entrada de datos habiendo conseguido que el nuevo mando funcione como dispositivo señalador para así con el teclado en pantalla se puedan entrar datos alfanuméricos y se puedan hacer elecciones como el avatar, formas de visualización y configuración en general.
+
+El apartado de los juegos en línea también es un dato a tener en cuenta un modelo de hibridación del juego tradicional con el software de comunicaciones que hasta entonces no tenía ancho de banda suficiente para ser ágil para poder jugar en línea.
+
+
+Por todo lo descrito considero un caso de éxito de la hibridación.
+
 
 
 
