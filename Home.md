@@ -38,11 +38,11 @@ Otro dato a tener en cuenta es la forma de entrada de datos habiendo conseguido 
 
 El apartado de los juegos en línea también es un dato a tener en cuenta un modelo de hibridación del juego tradicional con el software de comunicaciones que hasta entonces no tenía ancho de banda suficiente para ser ágil para poder jugar en línea.
 
+El control remoto contiene un acelerómetro tridimensional basado en MEMS, junto con sensores de detección de infrarrojos ubicados en el extremo más alejado del controlador.El accesorio Wii MotionPlus se conecta al puerto en la base del Wii Remote y aumenta los sensores existentes con giroscopios para permitir una detección de movimiento más fina.
 
 Por todo lo descrito considero un caso de éxito de la hibridación.
 
-
-
+***
 
 
 El segundo caso son los frigorífico inteligentes, que combinan el frigorífico tradicional con las nuevas tecnologías de micro cámaras, sensores de temperatura, asistentes virtuales, como los de Google, Amazon, Apple, listado de contenido y fecha de caducidad, elaboración de recetas, menús saludables, alarmas de temperatura del frigorífico, dosificadores de agua a la temperatura seleccionada, y cada día aparecen opciones nuevas que los hacen mas funcionales y reducen su consumo.
@@ -56,3 +56,5 @@ Hacer el ejercicio de utilizar las "gafas de Manovich" nos permite descubrir asp
 
 ## Referencias y Bibliografía
 Manovich, Lev. (2013). El Software toma el mando. Barcelona: Editorial UOC.
+Wikipedia en diferentes idiomas y artículos como por ejemplo https://en.wikipedia.org/wiki/Wii
+
