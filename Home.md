@@ -14,6 +14,8 @@ Una vez explorado mi entorno y buscando los nuevos modelos híbridos que tengo a
 ### • Just Dance de Nintendo Wii
 ### • Frigoríficos inteligentes
 
+***
+
 
 
 
@@ -35,6 +37,8 @@ El segundo caso son los frigorífico inteligentes, que combinan el frigorífico 
 
 Hacer el ejercicio de utilizar las "gafas de Manovich" nos permite descubrir aspectos cotidianos que nos pasan desapercibidos si no nos paramos un momento a observar.
 
+
+***
 
 ## Referencias y Bibliografía
 Manovich, Lev. (2013). El Software toma el mando. Barcelona: Editorial UOC.
