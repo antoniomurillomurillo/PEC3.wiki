@@ -45,7 +45,24 @@ Por todo lo descrito considero un caso de éxito de la hibridación.
 ***
 
 
-El segundo caso son los frigorífico inteligentes, que combinan el frigorífico tradicional con las nuevas tecnologías de micro cámaras, sensores de temperatura, asistentes virtuales, como los de Google, Amazon, Apple, listado de contenido y fecha de caducidad, elaboración de recetas, menús saludables, alarmas de temperatura del frigorífico, dosificadores de agua a la temperatura seleccionada, y cada día aparecen opciones nuevas que los hacen mas funcionales y reducen su consumo.
+El segundo caso son los frigorífico inteligentes, que combinan el frigorífico tradicional con las nuevas tecnologías de micro cámaras, sensores de temperatura, asistentes virtuales, como los de Google, Amazon, Apple, listado de contenido y fecha de caducidad, elaboración de recetas, menús saludables, alarmas de temperatura del frigorífico, dosificadores de agua a la temperatura seleccionada, y cada día aparecen opciones nuevas que los hacen mas funcionales y reducen su consumo.´
+
+Podemos encontrar sistemas que nos permiten elegir la temperatura e incluso la humedad deseada en cada zona de nuestro frigorífico inteligente. Otras tecnologías nos avisan por alarmas sonoras cuando nos dejamos la puerta abierta. Pero quizás los avances más importantes en la inteligencia artificial integrada en los frigorífico inteligentes es la capacidad de interactuar con ellos a través de Internet mediante su aplicación propia instalada en nuestro smartphone.
+
+Alexa, ¿qué hay en la nevera?, muchas personas conocen los asistentes virtuales, poco a poco tenemos mas equipos inteligentes en casa el término IoT o internet de las cosas avanza en nuestro entorno, ha llegado la hora de los frigoríficos inteligentes,
+
+![frigorífico inteligente](https://eloutput.com/app/uploads-eloutput.com/2021/04/frigorificos-inteligentes-1.jpg)
+
+Actualmente, algunos de los beneficios que aportan los frigoríficos inteligentes son:
+
+Gracias a las cámaras integradas en su interior (en los modelos que cuenten con ellas) podremos comprobar qué falta en nuestra nevera en cualquier momento y desde cualquier lugar. Por lo tanto, si estamos en el supermercado y no recordamos si nos falta cierto alimento, podremos acceder desde nuestro teléfono y simplemente verlo.
+Podremos ajustar la temperatura de forma remota en nuestro smartphone. Además, algunos modelos cuentan con modos que realizan diferentes acciones como el modo vacaciones o el eco.
+Algunos modelos nos indican, a través de la app en nuestro móvil, algunos consejos interesantes para organizar bien los alimentos en su interior.
+Aquellos que cuentan con una pantalla en su exterior disponen de diferentes funcionalidades interesantes como: añadir datos al calendario, reproducir música o contenido multimedia, interactuar con el asistente mediante comandos por voz o consultar los alimentos del interior sin abrir la puerta de la nevera.
+Todas esta funcionalidades, como ya te hemos comentado, depende de cada fabricante. Pero, con el paso del tiempo y si los usuarios que adquieran los primeros modelos que ya están a la venta dan buen feedback, no nos cabe duda que estas y muchas otras acciones llegarán en masa a las futuras neveras de nuestras casas.
+
+
+Por todo lo descrito considero un caso de éxito de la hibridación, el internet de las cosas ha hecho nacer este ejemplo de hibridación que nos facilitará nuestra vida cada día un poco mas.
 
 
 
@@ -57,4 +74,6 @@ Hacer el ejercicio de utilizar las "gafas de Manovich" nos permite descubrir asp
 ## Referencias y Bibliografía
 Manovich, Lev. (2013). El Software toma el mando. Barcelona: Editorial UOC.
 Wikipedia en diferentes idiomas y artículos como por ejemplo https://en.wikipedia.org/wiki/Wii
+https://www.electrodomesticosinteligentes.net/electrodomesticos-inteligentes/frigorificos-inteligentes/
+
 
