@@ -12,7 +12,7 @@ Cuando hablamos de hibridación tal y como dice Manovichi en su libro “Se pued
 
 Una vez explorado mi entorno y buscando los nuevos modelos híbridos que tengo a mi disposición y otros de los cuales he estado hablando en conversaciones entre amigos he optado por trabajar con Just Dance de Nintendo Wii y los frigoríficos inteligentes, opciones que nos aportan un nuevo medio resultado de unir los elementos tradicionales en mayor o menor medida a los medios digitales que aportan valor, funcionalidades y control a dichos elementos, o parafraseando a Lev Manovich "se unen y dan pie a una nueva gestalts de medios". Los dos ejemplos han sido consensuados con el profesor.
 
-### • Just Dance de Nintendo Wii
+### • Nintendo Wii con el juego Just Dance (sería valido para otros)
 ### • Frigoríficos inteligentes
 
 ***
@@ -44,6 +44,7 @@ Por todo lo descrito considero un caso de éxito de la hibridación.
 
 ***
 
+## • Frigoríficos inteligentes.
 
 El segundo caso son los frigorífico inteligentes, que combinan el frigorífico tradicional con las nuevas tecnologías de micro cámaras, sensores de temperatura, asistentes virtuales, como los de Google, Amazon, Apple, listado de contenido y fecha de caducidad, elaboración de recetas, menús saludables, alarmas de temperatura del frigorífico, dosificadores de agua a la temperatura seleccionada, y cada día aparecen opciones nuevas que los hacen mas funcionales y reducen su consumo.´
 
