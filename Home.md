@@ -1,5 +1,5 @@
-### PEC3_Manovich_Reloaded
 # Cultura Digital aula 1- Casos de hibridación
+### PEC3: Visionando el futuro con las gafas de Manovich
 
 Antonio Murillo Murillo
 ***
