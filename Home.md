@@ -62,6 +62,7 @@ Algunos modelos nos indican, a través de la app en nuestro móvil, algunos cons
 Aquellos que cuentan con una pantalla en su exterior disponen de diferentes funcionalidades interesantes como: añadir datos al calendario, reproducir música o contenido multimedia, interactuar con el asistente mediante comandos por voz o consultar los alimentos del interior sin abrir la puerta de la nevera.
 Todas esta funcionalidades, como ya te hemos comentado, depende de cada fabricante. Pero, con el paso del tiempo y si los usuarios que adquieran los primeros modelos que ya están a la venta dan buen feedback, no nos cabe duda que estas y muchas otras acciones llegarán en masa a las futuras neveras de nuestras casas.
 
+![frigo pantalla](https://eloutput.com/app/uploads-eloutput.com/2021/04/frigorificos-inteligentes-3.jpg)
 
 Por todo lo descrito considero un caso de éxito de la hibridación, el internet de las cosas ha hecho nacer este ejemplo de hibridación que nos facilitará nuestra vida cada día un poco mas.
 
