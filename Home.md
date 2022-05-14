@@ -73,8 +73,13 @@ Hacer el ejercicio de utilizar las "gafas de Manovich" nos permite descubrir asp
 ***
 
 ## Referencias y Bibliografía
+
 Manovich, Lev. (2013). El Software toma el mando. Barcelona: Editorial UOC.
+
 Wikipedia en diferentes idiomas y artículos como por ejemplo https://en.wikipedia.org/wiki/Wii
+
 https://www.electrodomesticosinteligentes.net/electrodomesticos-inteligentes/frigorificos-inteligentes/
+
+https://eloutput.com/productos/hogar/frigorifico-nevera-inteligente/
 
 
